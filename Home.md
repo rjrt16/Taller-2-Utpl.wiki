@@ -83,6 +83,9 @@ Paso 21 ejecutar el comando git push
 
 Paso 22 verificar que el repositorio en su cuenta de github este actualizado 
 
+![image](https://github.com/user-attachments/assets/59124bd0-f4ce-4c02-91ee-cec0beaef754)
+
+
 
 
 
